@@ -1,0 +1,6 @@
+{
+  "name": "Abogado Virtual Yucatan",
+  "description": "Plataforma legal premium asistida por IA para búsqueda, seguimiento y análisis de publicaciones del Diario Oficial de Yucatán.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI-powered legal analysis", "Real-time Gazette tracking", "Intelligent search", "PDF case reports"]
+}

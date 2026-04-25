@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", -apple-system, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg-primary: #FDFBF7;
+  --bg-secondary: #F8F4EE;
+  --bg-tertiary: #F1E9DE;
+  
+  --ink-primary: #0A192F;
+  --ink-secondary: #475569;
+  --ink-muted: #94A3B8;
+  
+  --accent-gold: #C5A059;
+  --accent-gold-soft: #D4B483;
+  --accent-gold-dark: #A67C37;
+  
+  --border-light: #E2E8F0;
+  --border-strong: #CBD5E1;
+  
+  --success: #059669;
+  --error: #DC2626;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--bg-primary)] text-[var(--ink-primary)] font-sans antialiased selection:bg-[var(--accent-gold)] selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight font-medium;
+  }
+}
+
+.institutional-gradient {
+  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+}
+
+.legal-card {
+  @apply bg-white border border-[var(--border-light)] rounded-sm shadow-sm transition-all duration-300;
+}
+
+.legal-card:hover {
+  @apply border-[var(--accent-gold-soft)] shadow-md translate-y-[-2px];
+}
+
+.btn-primary {
+  @apply bg-[var(--ink-primary)] text-white px-6 py-2 rounded-sm font-medium tracking-wide uppercase text-xs hover:bg-[var(--accent-gold-dark)] transition-colors;
+}
+
+.btn-secondary {
+  @apply border-2 border-[var(--ink-primary)] text-[var(--ink-primary)] px-6 py-2 rounded-sm font-medium tracking-wide uppercase text-xs hover:bg-[var(--bg-secondary)] transition-colors;
+}
